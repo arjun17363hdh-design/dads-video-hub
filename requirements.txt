@@ -2,3 +2,6 @@ flask
 flask-socketio
 yt-dlp
 eventlet
+gunicorn
+gevent
+gevent-websocket
